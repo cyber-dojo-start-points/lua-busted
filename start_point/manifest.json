@@ -1,14 +1,14 @@
 {
-  "display_name": "Lua 5.5.0, busted 2.3.0",
+  "display_name": "Lua 5.5.1, busted 2.3.0",
   "language": [
     "Lua",
-    "5.5.0"
+    "5.5.1"
   ],
   "test_framework": [
     "busted",
     "2.3.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/lua_busted:1321f5d@sha256:7b68fcb57fd3470f63e217a753c104fb9ef6a68b815670aabb251037b145a625",
+  "image_name": "ghcr.io/cyber-dojo-languages/lua_busted:af03820@sha256:ef34d6bb1af892007c3eb6c649972cb9c22ad2786c06a607743ab78b2beb580e",
   "visible_filenames": [
     "hiker_spec.lua",
     "hiker.lua",
